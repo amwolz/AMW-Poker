@@ -19,7 +19,7 @@ The codebase implements the following features to support gameplay:
 - **Pot Management** — Manages pots and tracks bets. Players can be all in with unequal amounts.
 - **AI Opponents** — Computer opponents play to the strength of their hand.
 - **Hand Ranking** — Evaluates players' hands and sorts them by type then rank.
-- **Pot Paritioning** — Partitions pot(s) to their respective winner(s).
+- **Pot Partitioning** — Partitions pot(s) to their respective winner(s).
 
 ## Design
 
